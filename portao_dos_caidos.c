@@ -213,6 +213,11 @@ int main(){
             }
         }
     }
+    else
+    {
+        printf("\nJogo finalizado.\n");
+        return 0;
+    }
 }
 
 void distribuirPontos(struct Personagem *personagem, int PontosDisponiveis)
@@ -292,4 +297,5 @@ int itensBuscar(char ItemNome[])
     
     printf("\nItem '%s' nao encontrado. Tente novamente.\n", ItemNome);
     return 1;
+
 }  
