@@ -37,7 +37,7 @@ int main(){
         printf("\n");
     } while (escolha < 1 || escolha > 2);
 
-    if(escolha != 2)
+    if(escolha == 1)
     {
         while (escolha != 3){
             do {
@@ -199,7 +199,7 @@ int main(){
                 printf("\n\n**/**/ Escolha De Armamento Extra **/**/\n");
                 do {
                     printf("\nDigite o nome de uma arma medieval ou escudo para adiciona ao seu equipamento: \n(digite em letras minusculas e sem espacos)\n");
-                    printf("Opcoes:\nEspada Longa,\nArco Curto,\nCajado Magico,\nEscudo Grande,\nBroquel,\nAdaga,\nClava,\nCimitarra,\nRapiera,\nFoice,\nMartelo de Guerra,\nLanca,\nMachado de Batalha,\nBesta,\nCaestus\n");
+                    printf("Opcoes:\n[Espada Longa;\nArco Curto;\nCajado Magico;\nEscudo Grande;\nBroquel;\nAdaga;\nClava;\nCimitarra;\nRapiera;\nFoice;\nMartelo de Guerra;\nLanca;\nMachado de Batalha;\nBesta;\nCaestus]\n\n");
                     scanf("%99s", ItemEscolhido);
                 } while(itensBuscar(ItemEscolhido) == 1);
 
@@ -300,4 +300,5 @@ int itensBuscar(char ItemNome[])
     return 1;
 
 }  
+
 
