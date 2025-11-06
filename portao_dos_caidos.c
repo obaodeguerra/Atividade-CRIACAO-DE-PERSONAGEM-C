@@ -1,4 +1,4 @@
-//Trabalho feito por Afonso, Fabricio, Lucas e Pedro; CRIAÇÃO DE PERSONAGENS.
+//Trabalho feito por Afonso Guimaraes, Fabricio Milano, Lucas Busch e Pedro H. Toniolo; CRIAÇÃO DE PERSONAGENS.
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
@@ -300,5 +300,6 @@ int itensBuscar(char ItemNome[])
     return 1;
 
 }  
+
 
 
